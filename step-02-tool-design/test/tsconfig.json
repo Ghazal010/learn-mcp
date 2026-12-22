@@ -1,0 +1,8 @@
+{
+  // Tests run inside the Workers runtime, so they need Cloudflare's test types.
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "types": ["@cloudflare/vitest-plugin/types"]
+  },
+  "include": ["./**/*.ts", "../worker-configuration.d.ts"]
+}
