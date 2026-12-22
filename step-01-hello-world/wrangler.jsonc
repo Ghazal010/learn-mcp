@@ -1,0 +1,12 @@
+{
+  // The Worker's name. After `wrangler deploy` it lives at
+  // https://learn-mcp-step-01.<your-subdomain>.workers.dev
+  "name": "learn-mcp-step-01",
+
+  // The file Cloudflare starts running. Wrangler bundles it (and everything it imports) for us.
+  "main": "src/index.ts",
+
+  // Pins Cloudflare's runtime behaviour to this date, so a future update can't silently change it.
+  // No "nodejs_compat" flag is needed: Node.js compatibility is on by default from 2026-08-04.
+  "compatibility_date": "2026-12-01"
+}
