@@ -1,6 +1,6 @@
 # Step 02 notes
 
-**Live MCP URL:** _(fill in after `npm run deploy`: `https://learn-mcp-step-02.<your-subdomain>.workers.dev/mcp`)_
+**Live MCP URL:** https://learn-mcp-step-02.ghazal-learn.workers.dev/mcp
 
 A notes server for Stockroom's sales reps: `list_notes`, `get_note`, `create_note`, `delete_note`,
 stored in Cloudflare Workers KV (binding `NOTES`). Built from the step 01 code.
@@ -44,4 +44,8 @@ Do not put real customer data in this server until then.
 
 ## What I would do differently next time
 
-_(write this yourself after you finish the step)_
+**What I learned:** I learned that I should keep permissions with AI very strict, especially for actions like deleting, write access and editing. When I work with Claude, it does not only run my tools; it also adds things on its own (for example, it added a date to my note by itself). So permissions matter a lot when working with AI.
+
+**What was hard:** The hard part was not really hard in the end. After I pasted the Cloudflare token, nothing appeared on the screen, and I thought I had made a mistake and the terminal was stuck. That was by design: the token is hidden when you type it, so it stays secret.
+
+**What I will learn next:** Next I will learn more about how Claude and ChatGPT handle tool permissions, so I can design safer delete and write tools.
